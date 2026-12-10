@@ -31,9 +31,13 @@
     </screenshot>
   </screenshots>
   <releases>
+    <release version="162.0-1" date="2026-12-09">
+      <url type="details">https://librewolf.dev/librewolf/bsys6/releases/tag/162.0-1</url>
+      <description></description>
+    </release>
     <release version="161.0.1-1" date="2026-12-02">
       <url type="details">https://librewolf.dev/librewolf/bsys6/releases/tag/161.0.1-1</url>
-      <description></description>
+      <description/>
     </release>
     <release version="161.0-1" date="2026-11-25">
       <url type="details">https://librewolf.dev/librewolf/bsys6/releases/tag/161.0-1</url>
