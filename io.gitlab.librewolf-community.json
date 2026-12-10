@@ -54,8 +54,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://dl.librewolf.net/librewolf/161.0.1-1/librewolf-161.0.1-1-linux-arm64-package.tar.xz",
-                    "sha256": "8e273e19cdd6ce1b4bf5f487c1d98f4c2854e73da59ff6cdd0cf4cb312999452",
+                    "url": "https://dl.librewolf.net/librewolf/162.0-1/librewolf-162.0-1-linux-arm64-package.tar.xz",
+                    "sha256": "0bb181153afb4b6fc8ec978849900f7646491dbb0e5b8340b71545fea77f5330",
                     "dest": "librewolf.tar.xz",
                     "strip-components": 1,
                     "only-arches": [
@@ -70,8 +70,8 @@
                 },
                 {
                     "type": "archive",
-                    "url": "https://dl.librewolf.net/librewolf/161.0.1-1/librewolf-161.0.1-1-linux-x86_64-package.tar.xz",
-                    "sha256": "64ab7bae36d4ed0a1c23b96fe4334b42abe7bbc05733898aa5822f95eb5e5ed6",
+                    "url": "https://dl.librewolf.net/librewolf/162.0-1/librewolf-162.0-1-linux-x86_64-package.tar.xz",
+                    "sha256": "ad4f4eacec638b978f1b664bfe20557b9f5126ba3cdf24c39b06f67963c2d4b5",
                     "dest": "librewolf.tar.xz",
                     "strip-components": 1,
                     "only-arches": [
